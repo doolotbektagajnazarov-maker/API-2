@@ -1,0 +1,31 @@
+.container{
+    width: 1240px;
+    padding: 0 20px;
+    margin: 0 auto;
+}
+
+body{
+    background-color: cadetblue;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(3, 300px);
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.card{
+    width: 300px;
+    padding: 10px;
+    background-color: rgb(0, 47, 134);
+    color: #ffffff;
+    display: flex;
+    flex-direction: column;
+    border-radius: 10px;
+    img{
+        width: 100%;
+        border-radius: 7px;
+    }
+
+}
